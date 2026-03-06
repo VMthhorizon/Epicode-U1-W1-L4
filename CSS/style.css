@@ -1,7 +1,182 @@
 body {
   width: 100%;
   background-image: url("/Assets/FE-S1-L4-Esercizio/assets/img/sfondo.png");
+  background-size: auto auto;
+  background-position: center;
+  background-repeat: repeat-y;
   font-family: "Poppins", sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+header {
+  background: linear-gradient(90deg, rgba(65, 105, 133), rgba(92, 149, 188));
+  box-shadow: -3px 5px 17px rgb(93, 93, 93);
+  box-sizing: border-box;
+  width: 20%;
+  margin: 1em auto;
+  padding: 2em;
+}
+header img {
+  width: 75%;
+  margin: 2em auto;
+  display: block;
+  text-align: center;
+}
+
+header p {
+  color: white;
+  text-align: center;
+  margin: 1em;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+header nav p {
+  margin: 5px;
+}
+
+nav i {
+  margin: 0 0.5em;
+}
+
+main {
+  background-color: white;
+  box-shadow: -3px 5px 17px rgb(93, 93, 93);
+  box-sizing: border-box;
+  width: 20%;
+  margin: 1em auto;
+  padding: 1em;
+  text-align: start;
+}
+
+main p {
+  margin: 1em 0;
+}
+
+h1 {
+  font-size: 2em;
+  font-weight: 500;
+  margin: 1em 0;
+}
+
+.title-container p {
+  color: grey;
+}
+
+strong {
+  color: rgba(136, 33, 109);
+  font-weight: bold;
+}
+
+em {
+  background-color: rgba(225, 224, 225);
+  border: 1px solid rgba(185, 183, 185);
+  border-radius: 5px;
+}
+
+ul li {
+  line-height: 1.2em;
+  margin: 1em 2em;
+  list-style-type: disc;
+}
+
+ol li {
+  line-height: 1.2em;
+  margin: 1em 2em;
+  list-style-type: decimal;
+}
+
+table {
+  border-bottom: 2px solid rgba(95, 100, 192);
+  text-align: center;
+}
+
+.title-row {
+  color: white;
+  background-color: rgba(95, 100, 192);
+}
+
+table td {
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(243, 243, 243);
+}
+
+a {
+  color: rgba(108, 166, 205);
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  margin: 2em auto;
+  display: block;
+  text-align: center;
+  border-radius: 20px;
+}
+
+form {
+  background-color: rgba(224, 224, 226);
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1em auto;
+  padding: 1em;
+  line-height: 1.2em;
+}
+
+h2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+input {
+  width: 70%;
+  height: 30px;
+  border-style: none;
+  border-bottom-style: dashed;
+}
+
+button {
+  background-color: rgba(89, 95, 190);
+  color: white;
+  width: 25%;
+  height: 30px;
+  border: none;
+}
+
+.articoli-container {
+  background-color: rgba(224, 224, 226);
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1em auto;
+  padding: 1em;
+  line-height: 1.2em;
+}
+
+blockquote {
+  text-align: end;
+}
+
+footer {
+  color: white;
+  background: linear-gradient(0deg, rgba(53, 59, 58), rgba(52, 84, 100));
+  box-shadow: -3px 5px 17px rgb(93, 93, 93);
+  box-sizing: border-box;
+  width: 20%;
+  margin: 1em auto;
+  padding: 1em;
+  text-align: center;
+  line-height: 1.2em;
+}
+
+#copyright {
+  color: rgba(202, 0, 239);
+}
+
+h3 {
+  margin: 0.5em 0;
 }
